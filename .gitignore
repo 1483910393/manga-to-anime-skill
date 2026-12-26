@@ -1,0 +1,35 @@
+# Secrets & local credentials
+.env
+.env.*
+*.dpapi
+*.key
+*.pem
+
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model weights, caches & large media
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.cube
+cache/
+tmp/
+work/
+outputs/
+*.log
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini

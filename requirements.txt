@@ -1,0 +1,10 @@
+# Core image & LUT processing dependencies for manga-to-anime-pipeline scripts
+numpy>=1.24
+opencv-python>=4.8
+pillow>=10.0
+scipy>=1.11
+color-matcher>=0.6.0
+
+# Optional (needed for extract_manga_lines.py / build_hybrid_plate.py on-the-fly erika.pth & local LaMa):
+# torch==2.5.1
+# iopaint>=1.6.0
